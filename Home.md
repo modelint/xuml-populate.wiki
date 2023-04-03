@@ -10,6 +10,7 @@ Once that is completed, the Activity Subsystem will be populated with the parsed
 
 The metamodel Activity Subsystem is at about 90% completion. By attempting to populate it with parsed actions, I hope to get it finished for presentation of the complete Shlaer-Mellor Metamodel and Scrall 2.0 as a full fledged action language by the end of the 2023.
 
+All during evenings and weekends with a toddler tugging at my arm.
+
 This is a big year for Shlaer-Mellor.
 
-All during evenings and weekends with a toddler tugging at my arm.
