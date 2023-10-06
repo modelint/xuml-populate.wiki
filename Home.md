@@ -20,26 +20,14 @@ Now that your system is successfully loaded into the metamodel database, you can
 
 ### Documentation and resources
 
-The purpose of this wiki is to fully document the design and usage of the metamodel populator with links to helpful illustrations, videos, books and other helpful resources.
+The purpose of this wiki is to fully document the design and usage of the metamodel populator with links to helpful illustrations, videos, books and other helpful resources. Links to other repositories in the Blueprint modeling ecosystem will be provided throughout.
 
 ## Latest project status
 
+### 23-10-6
+We don't yet have a distribution release yet, but lots of progress is being made with that goal in mind. We're thinking first quarter of 2024.
 
+The latest development is that domains, class models, state machines, and a fair amount of action language is currently being validated and loaded into the metamodel. The Scrall parser is looking good and fairly stable over the past months. There are still a lot of gaps and important things like diagnostics, testing, and documentation that need to be developed throughout to provide a solid first release. Work is ongoing!
 
-
-Here we load the Shlaer-Mellor metammodel into a TclRAL database.
-
-So far, class models and state models load into the database okay via PyRAL (yet another work in progress).
-
-I am in the process of building a Scrall grammar and parser (included in this repo).
-
-It is going well.
-
-Once that is completed, the Activity Subsystem will be populated with the parsed actions.
-
-The metamodel Activity Subsystem is at about 90% completion. By attempting to populate it with parsed actions, I hope to get it finished for presentation of the complete Shlaer-Mellor Metamodel and Scrall 2.0 as a full fledged action language by the end of the 2023.
-
-All during evenings and weekends with a toddler tugging at my arm.
-
-This is a big year for Shlaer-Mellor.
-
+Expect another update later this month.
+ 
