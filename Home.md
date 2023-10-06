@@ -29,5 +29,7 @@ We don't yet have a distribution release yet, but lots of progress is being made
 
 The latest development is that domains, class models, state machines, and a fair amount of action language is currently being validated and loaded into the metamodel. The Scrall parser is looking good and fairly stable over the past months. There are still a lot of gaps and important things like diagnostics, testing, and documentation that need to be developed throughout to provide a solid first release. Work is ongoing!
 
+Also this wiki is finally underway.
+
 Expect another update later this month.
  
