@@ -8,6 +8,7 @@ The metamodel defines the semantic building blocks necessary to express a Shlaer
 
 A modeler specifies a system consisting of a set of domains, class models, state machines, and activities. This specification is a set of text files that describe all these model elements. A small handfull of DSLs (domain specific languages) have been defined to ensure that the text specifications are adequately detailed, consistent with the metamodel, and machine readable.
 
+For example, a class model is written as a *.xcm (executable class model) file. A state machine is a *.xsm (executable state machine) and activities are expressed using an action language named [Scrall](https://github.com/modelint/scrall/wiki)
 
 
 
