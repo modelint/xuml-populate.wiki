@@ -2,6 +2,8 @@
 
 Our goal here is to define a repository for the [Shlaer-Mellor xUML metamodel](https://github.com/modelint/shlaer-mellor-metamodel/wiki) and then provide the tooling necessary to populate that repository with user specific models.
 
+The metamodel defines the semantic building blocks necessary to express a Shlaer-Mellor xUML modeled system. It is basically xUML modeled using xUML. From here on in, when I use the term 'xUML' I am referring to Shlaer-Mellor Executable UML as defined in the metamodel link above.
+
 
 
 
