@@ -1,3 +1,11 @@
+# Introduction and Status
+
+Our goal here is to define a repository for the [Shlaer-Mellor xUML metamodel](https://github.com/modelint/shlaer-mellor-metamodel/wiki) and then provide the tooling necessary to populate that repository with user specific models.
+
+
+
+
+
 Here we load the Shlaer-Mellor metammodel into a TclRAL database.
 
 So far, class models and state models load into the database okay via PyRAL (yet another work in progress).
