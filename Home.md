@@ -10,6 +10,10 @@ A modeler specifies a system consisting of a set of domains, class models, state
 
 For example, a class model is written as a *.xcm (executable class model) file. A state machine is a *.xsm (executable state machine) and activities are expressed using an action language named [Scrall](https://github.com/modelint/scrall/wiki)
 
+All of these model specifications and associated documentation are organized into a system package which is just a hierarchy of folders and files.
+
+The xuml populator will then parse all of the model files into model semantics (classes, attributes, states, signals, traverse actions, etc) and stuff them into a predefined metamodel database.
+
 
 
 
