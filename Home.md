@@ -24,7 +24,11 @@ The purpose of this wiki is to fully document the design and usage of the metamo
 
 ## Latest project status
 
-### 25-2-21
+### 25-4-29
 
-Finally resuming the work here after a hiatus.
+Just released version 0.2.0!
+
+* Populates the metamodel Wave and Wave Assignment classes to establish the required order of execution of data flow diagram actions to support Activity execution
+* The class model *.xcm file is now stored in a dedicated folder
  
+
