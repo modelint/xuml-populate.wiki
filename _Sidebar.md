@@ -3,4 +3,10 @@
 + [[Terminology]]
 + [[Guiding principles]]
 
+---
+
+### Design
+
++ [[Trace]]
+
 
