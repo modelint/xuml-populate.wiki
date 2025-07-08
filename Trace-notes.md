@@ -12,5 +12,5 @@ We assume that each top level directory in the system package is a domain packag
 
 Within each domain package we look for one or more subsystem packages.
 
-Each subsytem requires an executable class model (*.xcm) file. We parse that file using our class model parser [xcm-parser]()
+Each subsytem requires an executable class model (*.xcm) file. We parse that file using our class model parser [xcm-parser](https://github.com/modelint/xcm-parser)
 
