@@ -22,7 +22,7 @@ Our System maintains a dictionary keyed by domain name named self.content. For e
 self.content:
   Elevator Management:
     subsystems:
-      elevator
+      Elevator
          class model: cm_parse
          methods:
            # Methods content dictionary
