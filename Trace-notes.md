@@ -16,7 +16,7 @@ Each subsytem requires an executable class model (*.xcm) file. We parse that fil
 
 For the first, and possibly only, class model, we'll grab the domain name and alias out of the parsed data.
 
-In fact, at this point our plan is to parse all of the parseable files for each Domain in the System. For now these are the methods and state machines.
+In fact, at this point our plan is to parse all of the parseable files for each Domain in the System. For now these are the methods and state models.
 
 Our System maintains a dictionary keyed by domain name named self.content. For each domain we keep a sub-dictionary keyed by subsystem name.  Using the [Elevator Case Study](https://github.com/modelint/elevator) as our example:
 
@@ -37,6 +37,15 @@ self.content:
 Now we move on to any and all methods in the current subsystem. Methods are organized by class folder, so we descend into each looking for any Method (*.mtd) files to parse.
 
 For each that we parse we put it under the appropriate methods key by method name.
+
+As of this writing we just have the ping method in the Cabin class folder.
+
+Now we iterate through all of the state models.
+
+And as of this writing, we just have the Accessible Shaft Level lifecycle state model. So it's name is the same as the associated class name.
+
+Next we would parse any external entity operations, but we'll hold off on that for now since the whole principle for managing bridging (explicit and implicit)
+among domains is still under review. Rest assured, we'll come back to this and end up parsing something similar to external entity operations.
 
 
    
