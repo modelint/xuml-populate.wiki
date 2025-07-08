@@ -8,6 +8,8 @@ Assuming a path to the system package has been supplied via args.system, we'll c
 
 ## System
 
+### init
+
 We assume that each top level directory in the system package is a domain package. The term package is interchangeable with directory, but the term 'package' implies that the contents conform to certain naming and organization policies to organize the intended content.
 
 Within each domain package we look for one or more subsystem packages.
@@ -46,6 +48,12 @@ And as of this writing, we just have the Accessible Shaft Level lifecycle state 
 
 Next we would parse any external entity operations, but we'll hold off on that for now since the whole principle for managing bridging (explicit and implicit)
 among domains is still under review. Rest assured, we'll come back to this and end up parsing something similar to external entity operations.
+
+Now that everything in the system is parsed, we're ready to begin population. So we call the System.populate() method and continue from there.
+
+### populate
+
+
 
 
    
