@@ -10,3 +10,7 @@ Assuming a path to the system package has been supplied via args.system, we'll c
 
 We assume that each top level directory in the system package is a domain package. The term package is interchangeable with directory, but the term 'package' implies that the contents conform to certain naming and organization policies to organize the intended content.
 
+Within each domain package we look for one or more subsystem packages.
+
+Each subsytem requires an executable class model (*.xcm) file. We parse that file using our class model parser [xcm-parser]()
+
