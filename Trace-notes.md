@@ -14,3 +14,22 @@ Within each domain package we look for one or more subsystem packages.
 
 Each subsytem requires an executable class model (*.xcm) file. We parse that file using our class model parser [xcm-parser](https://github.com/modelint/xcm-parser)
 
+For the first, and possibly only, class model, we'll grab the domain name and alias out of the parsed data.
+
+Our System maintains a dictionary keyed by domain name named self.content. For each domain we keep a sub-dictionary keyed by subsystem name.  Using the [Elevator Case Study](https://github.com/modelint/elevator) as our example:
+
+```
+self.content:
+  Elevator Management:
+    subsystems:
+      elevator
+         class model: cm_parse
+         methods:
+           # Methods content dictionary
+         state models:
+           # State models content dictionary
+         external:
+           # External entity content dictionary
+```
+   
+
