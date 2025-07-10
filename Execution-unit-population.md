@@ -17,6 +17,3 @@ _It's an important distinction, but not clear if we care about it at this level 
 Assuming we have a single statement we go to populate it by invoking a method on the Statement class:
 
     boundary_actions = Statement.populate(activity_data, single_statement)
-
-## Statement
-
