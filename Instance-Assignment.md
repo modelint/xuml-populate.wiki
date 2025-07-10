@@ -40,6 +40,10 @@ The Traverse Action validates the path, raising an exception if there is any inc
 
 For our example its ACTN1 and F3 many-instance flow of type Accessible Shaft Level
 
+We check our first_action flag, which is True and, since it is, we set our self.initial_action to ACTN1 since that's the boundary input action of our instance set data flow.
+
+We also check the count of components and see that this is also that ACTN1 is the final boundary action as well. In other words, our instance set was populated as a single Traversal Action.
+
 
 
 
