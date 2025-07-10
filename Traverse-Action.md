@@ -1,2 +1,1 @@
-Since the path begins with a '/' it requires an executing instance as the starting point. This is allowed only in a Lifecycle State or Method Activity.
-So if our initial component is None, we need to raise an exception.
+<tbd>
