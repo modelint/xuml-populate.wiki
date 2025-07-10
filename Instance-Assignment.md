@@ -38,6 +38,8 @@ Otherwise, we execute the 'PATH_a' case which tells us to populate a Traverse Ac
 
 The Traverse Action validates the path, raising an exception if there is any inconsistency with the user (domain) class model and then we obtain the action id as well as the output flow named tuple from the Traverse Action.
 
+For our example its ACTN1 and F3 many-instance flow of type Accessible Shaft Level
+
 
 
 
