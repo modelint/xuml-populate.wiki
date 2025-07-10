@@ -4,4 +4,6 @@ We also set a class_cursor to track which class is currently providing the insta
 
 And we initialize a string, name, which we'll use to uniquely identify our traverse action.
 
-We check to ensure the path length has at least two hop elements.
+We check to ensure the path length has at least two hop elements, otherwise we can't hop anywhere.
+
+Also we ensure that the destination class exists in our model.
