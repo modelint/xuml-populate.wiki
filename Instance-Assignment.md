@@ -44,6 +44,7 @@ We check our first_action flag, which is True and, since it is, we set our self.
 
 We also check the count of components and see that this is also that ACTN1 is the final boundary action as well. In other words, our instance set was populated as a single Traversal Action.
 
+So now we bounce back to the instance assignment to deal with the LHS and we return our boundary action which is both initial and final as well as the resultant component flow named tuple (F3).
 
 
 
