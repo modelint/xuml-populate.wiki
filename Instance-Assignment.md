@@ -28,6 +28,11 @@ And for reference, the corresponding scrall is:
 
     /R2/R28/Shaft Level/R3/Accessible Shaft Level
 
+So there is only one component to the instance set which happens to be a Path_a named tuple.
+
+Since the path begins with a '/' it requires an executing instance as the starting point. This is allowed only in a Lifecycle State or Method Activity.
+So if our initial component is None, we need to raise an exception.
+
 
 
 
