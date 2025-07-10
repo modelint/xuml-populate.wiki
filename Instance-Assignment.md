@@ -20,5 +20,9 @@ The first action we parse out is a special case, so we use a boolean first_actio
 
 Now we iterate through the components of the iset parse.
 
+For our example, we have this:
+
+    PATH_a(hops=[R_a(rnum='R2'), R_a(rnum='R28'), N_a(name='Shaft Level'), R_a(rnum='R3'), N_a(name='Accessible Shaft Level')])
+
 
 
