@@ -24,5 +24,10 @@ For our example, we have this:
 
     PATH_a(hops=[R_a(rnum='R2'), R_a(rnum='R28'), N_a(name='Shaft Level'), R_a(rnum='R3'), N_a(name='Accessible Shaft Level')])
 
+And for reference, the corresponding scrall is:
+
+    /R2/R28/Shaft Level/R3/Accessible Shaft Level
+
+
 
 
