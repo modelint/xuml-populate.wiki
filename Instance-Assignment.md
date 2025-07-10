@@ -46,6 +46,13 @@ We also check the count of components and see that this is also that ACTN1 is th
 
 So now we bounce back to the instance assignment to deal with the LHS and we return our boundary action which is both initial and final as well as the resultant component flow named tuple (F3).
 
+### Instance Assignment (after RHS processed)
+
+The output of the RHS is assigned to the iset_instance_flow variable and we check to make sure that its multiplicity matches that of the assignment operator.
+So if we were expecting to assign at most a single instance and the flow variable is defined as having many instances, we raise an exception.
+
+For our example, we are expecting zero to many, so we are good with the many instance flow that was returned.
+
 
 
 
