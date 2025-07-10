@@ -60,6 +60,18 @@ Finally we ensure that the type of the LHS and RHS flows match (same class).
 If the assignemnt is valid, and in our example it is, we label the output flow of the InstanceSet to the name specfied on the LHS.
 This is done by migrating the already populated Unlabled Flow to a Labled Flow.
 
+Note that an Instance Assignment never outputs more than one final flow and this means that the LHS can specify at most one destination label.
+
+So you can't do this:
+
+```
+    a, b = /R1/R2/classA, /R1/R5/classB  // This is NOT supported
+```
+
+Therefore we know that we are returning at most one initial and at most one final boundary action as a result of our Instance Set population.
+
+In our example, we're returnign ACTN1 as both the initial and the final as single element sets.
+
 
 
 
