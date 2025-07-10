@@ -58,6 +58,8 @@ OR
 
     process_synch_output(...) // This statement set produces output from the method (a return value)
 
+Each takes the Activity_ap named tuple in the activity_detail variable as input along with the parse of the statement set.
+
 
     
         
