@@ -27,5 +27,8 @@ Cabin:
         text : ...
         parse : [[Execution_Unit_a(statement_set=...
 ```
+
+We iterate through each class and method creating an instance of Method Activity to perform the action population, sending the
+method name, class name, entire method data item, ex: Ping: anum, domain, text, parse.
     
         
