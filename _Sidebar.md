@@ -8,5 +8,6 @@
 ### Design
 
 + [[Trace notes]]
++ [[Activity population]]
 
 
