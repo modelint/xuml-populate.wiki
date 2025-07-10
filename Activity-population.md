@@ -29,6 +29,21 @@ Cabin:
 ```
 
 We iterate through each class and method creating an instance of Method Activity to perform the action population, sending the
-method name, class name, entire method data item, ex: Ping: anum, domain, text, parse.
+method name, class name, entire activity (method) data item, ex: Ping: anum, domain, text, parse.
+
+## Method Activity
+
+We initialize this instance by setting a few useful self attributes and then proceed to populate the execution units.
+
+### pop_xunits()
+
+We obtain the Method signature number (signum) from the database since it was populated earlier and also
+lookup the id of the executing instance. This is the flow that provides a reference to self inside the Activity.
+
+We then create a named tuple: Activity_ap
+
+Activity_ap is the same named tuple we use for state and ee activities. To customize it for a Method Activity
+we leave the sname, state_model, smtype, eename, and piflow fields empty. And since this is a Method, the xiflow
+always has a value.
     
         
