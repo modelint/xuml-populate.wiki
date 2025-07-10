@@ -31,9 +31,10 @@ And for reference, the corresponding scrall is:
 So there is only one component to the instance set which happens to be a Path_a named tuple.
 
 Since the path begins with a '/' it requires an executing instance as the starting point. This is allowed only in a Lifecycle State or Method Activity.
-So if our initial component is None, we need to raise an exception.
+We can tell if the path is the very first component in the instance set that it is intending to traverse from the executing instance. So if that's the case,
+we verify that if we have a State activity, that State is not in an Assigner State Model, otherwise we raise an exception.
 
-We execute the 'PATH_a' case which tells us to populate a Traverse Action.
+Otherwise, we execute the 'PATH_a' case which tells us to populate a Traverse Action.
 
 
 
