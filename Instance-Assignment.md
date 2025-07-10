@@ -36,7 +36,7 @@ we verify that if we have a State activity, that State is not in an Assigner Sta
 
 Otherwise, we execute the 'PATH_a' case which tells us to populate a Traverse Action.
 
-The Traverse Action validates the path, raising an exception if there is any inconsistency with the user (domain) class model and then we obtain the action id as well as the output flow from the Traverse Action.
+The Traverse Action validates the path, raising an exception if there is any inconsistency with the user (domain) class model and then we obtain the action id as well as the output flow named tuple from the Traverse Action.
 
 
 
