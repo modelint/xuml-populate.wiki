@@ -45,5 +45,19 @@ We then create a named tuple: Activity_ap
 Activity_ap is the same named tuple we use for state and ee activities. To customize it for a Method Activity
 we leave the sname, state_model, smtype, eename, and piflow fields empty. And since this is a Method, the xiflow
 always has a value.
+
+A statement set is either a single standalone statement or a bracketed group of statements (such as the true or false
+component of a decision)
+
+We iterate through each parsed statement set of the Method invoke a ExecutionUnit processing(...) python method
+for each. For a Method activity, we either call:
+
+    process_method_statement_set(...) // For all statement sets except the one that returns a method value
+
+OR
+
+    process_synch_output(...) // This statement set produces output from the method (a return value)
+
+
     
         
