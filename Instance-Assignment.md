@@ -53,6 +53,13 @@ So if we were expecting to assign at most a single instance and the flow variabl
 
 For our example, we are expecting zero to many, so we are good with the many instance flow that was returned.
 
+We check to see if we need to prefix the labeled output flow (name on the RHS) with a case prefix and we don't since we aren't part of a switch action in this example.
+
+Finally we ensure that the type of the LHS and RHS flows match (same class).
+
+If the assignemnt is valid, and in our example it is, we label the output flow of the InstanceSet to the name specfied on the LHS.
+This is done by migrating the already populated Unlabled Flow to a Labled Flow.
+
 
 
 
