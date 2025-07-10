@@ -8,5 +8,5 @@ Now we need to be careful here, because an assigner does not have an executing i
 
 Now we process the rhs of our statement which, in the case of an instance assignment, will always be an instance set.
 
-## Instance Set.process(...)
+### Instance Set.process(...)
 
