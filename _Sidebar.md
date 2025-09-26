@@ -5,6 +5,8 @@
 
 ---
 
+### Technical Notes
+
 ### Design
 
 + [[Trace notes]]
